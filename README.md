@@ -26,7 +26,24 @@ To build a C program that prints integer, float,character, and string literals o
 ### Step 4: 
    Stop
 # Program:
+```c
+#include <stdio.h>
+
+int main() {
+    printf("Integer literal: %d, Size: %zu bytes\n", 10, sizeof(10));
+    printf("Float literal: %.2f, Size: %zu bytes\n", 3.14f, sizeof(3.14f));
+    printf("Character literal: %c, Size: %zu bytes\n", 'A', sizeof('A'));
+    printf("String literal: %s, Size: %zu bytes\n", "Hello C", sizeof("Hello C"));
+    return 0;
+}
+```
 # Output:
+```text
+Integer literal: 10, Size: 4 bytes
+Float literal: 3.14, Size: 4 bytes
+Character literal: A, Size: 4 bytes
+String literal: Hello C, Size: 8 bytes
+```
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -57,7 +74,23 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6:  
   Stop
 # Program:
+```c
+#include <stdio.h>
+
+#define PI 3.14
+
+int main() {
+    const int MAX = 100;
+    printf("Macro constant PI: %.2f\n", PI);
+    printf("Constant variable MAX: %d\n", MAX);
+    return 0;
+}
+```
 # Output:
+```text
+Macro constant PI: 3.14
+Constant variable MAX: 100
+```
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -81,7 +114,30 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 5:    
    Stop
 # Program:
+```c
+#include <stdio.h>
+
+int main() {
+    int a = 10;
+    float b = 3.14f;
+    double c = 3.14159265;
+    char d = 'A';
+
+    printf("Integer: %d\n", a);
+    printf("Float: %.2f\n", b);
+    printf("Double: %.8lf\n", c);
+    printf("Character: %c\n", d);
+
+    return 0;
+}
+```
 # Output:
+```text
+Integer: 10
+Float: 3.14
+Double: 3.14159265
+Character: A
+```
 # Result: 
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
@@ -120,10 +176,61 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+```c
+#include <stdio.h>
+
+int main() {
+    int a, b;
+
+    printf("Enter two integers: ");
+    scanf("%d %d", &a, &b);
+
+    printf("\nArithmetic Operations:\n");
+    printf("Addition: %d\n", a + b);
+    printf("Subtraction: %d\n", a - b);
+    printf("Multiplication: %d\n", a * b);
+    if (b != 0) {
+        printf("Division: %d\n", a / b);
+        printf("Remainder: %d\n", a % b);
+    } else {
+        printf("Division and Remainder: Cannot divide by zero\n");
+    }
+
+    printf("\nBitwise Operations:\n");
+    printf("AND (a & b): %d\n", a & b);
+    printf("OR (a | b): %d\n", a | b);
+    printf("XOR (a ^ b): %d\n", a ^ b);
+    printf("Left Shift (a << 1): %d\n", a << 1);
+    printf("Right Shift (a >> 1): %d\n", a >> 1);
+    printf("NOT (~a): %d\n", ~a);
+    printf("NOT (~b): %d\n", ~b);
+
+    return 0;
+}
+```
 # Output:
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
+```text
+Enter two integers: 10 5
 
+Arithmetic Operations:
+Addition: 15
+Subtraction: 5
+Multiplication: 50
+Division: 2
+Remainder: 0
+
+Bitwise Operations:
+AND (a & b): 0
+OR (a | b): 15
+XOR (a ^ b): 15
+Left Shift (a << 1): 20
+Right Shift (a >> 1): 5
+NOT (~a): -11
+NOT (~b): -6
+```
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
 # IAPR-1- Module 1 - FoC
@@ -165,7 +272,30 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+```c
+#include <stdio.h>
+
+int main() {
+    char ch;
+
+    printf("Enter a character: ");
+    scanf("%c", &ch);
+
+    (ch >= '0' && ch <= '9') ? printf("Digit\n") :
+    ((ch >= 'A' && ch <= 'Z') || (ch >= 'a' && ch <= 'z')) ?
+        ((ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u' ||
+          ch == 'A' || ch == 'E' || ch == 'I' || ch == 'O' || ch == 'U') ?
+            printf("Vowel\n") : printf("Consonant\n")) :
+        printf("Special Symbol\n");
+
+    return 0;
+}
+```
 # Output:
+```text
+Enter a character: A
+Vowel
+```
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
