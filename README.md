@@ -25,8 +25,26 @@ To build a C program that prints integer, float,character, and string literals o
    
 ### Step 4: 
    Stop
-# Program:
+   
+### Program:
+```c
+#include <stdio.h>
+
+int main() {
+    printf("Integer literal: %d, Size: %zu bytes\n", 10, sizeof(10));
+    printf("Float literal: %f, Size: %zu bytes\n", 3.14f, sizeof(3.14f));
+    printf("Character literal: %c, Size: %zu byte\n", 'A', sizeof('A'));
+    printf("String literal: %s, Size: %zu bytes\n", "Hello C", sizeof("Hello C"));
+    return 0;
+}
+```
 # Output:
+```
+Integer literal: 10, Size: 4 bytes
+Float literal: 3.140000, Size: 4 bytes
+Character literal: A, Size: 4 byte
+String literal: Hello C, Size: 8 bytes
+```
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -57,7 +75,25 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6:  
   Stop
 # Program:
+```c
+#include <stdio.h>
+
+#define PI 3.14159
+
+int main() {
+    const int DAYS = 7;
+
+    printf("Value of macro constant PI: %.5f\n", PI);
+    printf("Value of constant variable DAYS: %d\n", DAYS);
+
+    return 0;
+}
+```
 # Output:
+```text
+Value of macro constant PI: 3.14159
+Value of constant variable DAYS: 7
+```
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -81,7 +117,30 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 5:    
    Stop
 # Program:
+```c
+#include <stdio.h>
+
+int main() {
+    int num = 10;
+    float fnum = 3.14f;
+    double dnum = 3.14159265;
+    char ch = 'A';
+
+    printf("Integer value: %d\n", num);
+    printf("Float value: %.2f\n", fnum);
+    printf("Double value: %.8lf\n", dnum);
+    printf("Character value: %c\n", ch);
+
+    return 0;
+}
+```
 # Output:
+```text
+Integer value: 10
+Float value: 3.14
+Double value: 3.14159265
+Character value: A
+```
 # Result: 
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
@@ -120,7 +179,56 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+```c
+#include <stdio.h>
+
+int main() {
+    int a, b;
+
+    printf("Enter two integers: ");
+    scanf("%d %d", &a, &b);
+
+    // Arithmetic operations
+    printf("\n--- Arithmetic Operations ---\n");
+    printf("Sum (a + b): %d\n", a + b);
+    printf("Difference (a - b): %d\n", a - b);
+    printf("Product (a * b): %d\n", a * b);
+    printf("Quotient (a / b): %d\n", a / b);
+    printf("Remainder (a %% b): %d\n", a % b);
+
+    // Bitwise operations
+    printf("\n--- Bitwise Operations ---\n");
+    printf("AND (a & b): %d\n", a & b);
+    printf("OR (a | b): %d\n", a | b);
+    printf("XOR (a ^ b): %d\n", a ^ b);
+    printf("Left shift (a << b): %d\n", a << b);
+    printf("Right shift (a >> b): %d\n", a >> b);
+    printf("Bitwise NOT (~a): %d\n", ~a);
+    printf("Bitwise NOT (~b): %d\n", ~b);
+
+    return 0;
+}
+```
 # Output:
+```text
+Enter two integers: 10 2
+
+--- Arithmetic Operations ---
+Sum (a + b): 12
+Difference (a - b): 8
+Product (a * b): 20
+Quotient (a / b): 5
+Remainder (a % b): 0
+
+--- Bitwise Operations ---
+AND (a & b): 2
+OR (a | b): 10
+XOR (a ^ b): 8
+Left shift (a << b): 40
+Right shift (a >> b): 2
+Bitwise NOT (~a): -11
+Bitwise NOT (~b): -3
+```
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -165,7 +273,30 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+```c
+#include <stdio.h>
+
+int main() {
+    char ch;
+
+    printf("Enter a character: ");
+    scanf(" %c", &ch);
+
+    (ch >= '0' && ch <= '9') ? printf("Digit\n") :
+    ((ch >= 'A' && ch <= 'Z') || (ch >= 'a' && ch <= 'z')) ?
+        ((ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u' ||
+          ch == 'A' || ch == 'E' || ch == 'I' || ch == 'O' || ch == 'U') ?
+            printf("Vowel\n") : printf("Consonant\n")) :
+    printf("Special Symbol\n");
+
+    return 0;
+}
+```
 # Output:
+```text
+Enter a character: e
+Vowel
+```
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
